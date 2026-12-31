@@ -1,0 +1,1740 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>BMJ연기학원 · 제휴 제안 · 강사진</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --bg-soft: #111720;
+    --surface: #141b24;
+    --surface-2: #182230;
+    --navy-tint: #132133;
+    --line: rgba(255, 255, 255, 0.11);
+    --line-strong: rgba(255, 255, 255, 0.2);
+    --text: #f5f4f0;
+    --text-2: #c2c8d1;
+    --muted: #8a94a3;
+    --gold: #d2b38c;
+    --gold-soft: rgba(210, 179, 140, 0.14);
+    --blue-brand: #1c2296;
+    --radius: 14px;
+    --maxw: 1120px;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.55;
+    overflow-x: hidden;
+  }
+
+  body {
+    padding-bottom: calc(40px + env(safe-area-inset-bottom));
+  }
+
+  img { display: block; max-width: 100%; }
+
+  a { color: inherit; text-decoration: none; }
+
+  /* Header & Tabs */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(13, 17, 23, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 12px 18px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  .brand-logo {
+    width: 34px;
+    height: 34px;
+    border-radius: 6px;
+    object-fit: cover;
+    border: 1px solid rgba(255,255,255,0.12);
+    flex-shrink: 0;
+  }
+  .brand-name {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--text);
+    white-space: nowrap;
+  }
+  .brand-sub {
+    font-family: 'Barlow Condensed', 'Pretendard', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .brand-cta {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--gold);
+    border: 1px solid rgba(210, 179, 140, 0.4);
+    border-radius: 999px;
+    padding: 7px 13px;
+    min-height: 34px;
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+  }
+  .brand-cta:active { opacity: 0.7; }
+
+  .nav-tabs {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    min-width: 0;
+  }
+  .nav-tabs::-webkit-scrollbar { display: none; }
+  .nav-tab {
+    flex: 1 0 auto;
+    min-height: 44px;
+    padding: 10px 14px;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.18s, border-color 0.18s;
+    white-space: nowrap;
+  }
+  .nav-tab.active {
+    color: var(--text);
+    border-bottom-color: var(--gold);
+  }
+
+  /* Layout */
+  .container {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 18px;
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  .section {
+    padding: 40px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .section:last-child { border-bottom: none; }
+
+  .sec-head {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+  .sec-label {
+    font-family: 'Barlow Condensed', 'Pretendard', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--gold);
+  }
+  .sec-title {
+    margin: 0;
+    font-family: 'Hahmlet', serif;
+    font-weight: 500;
+    font-size: clamp(24px, 5vw, 36px);
+    line-height: 1.28;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+  .sec-desc {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-2);
+    max-width: 640px;
+  }
+
+  @media (min-width: 780px) {
+    .topbar-inner {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 28px;
+    }
+    .nav-tabs { flex: 0 0 auto; gap: 4px; }
+    .nav-tab { border-bottom-width: 2px; padding: 12px 16px; }
+    .container { padding: 0 28px; }
+    .section { padding: 54px 0; }
+    .sec-head-split {
+      flex-direction: row;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+  }
+
+  /* Hero Cover (matching p.1) */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    min-height: 460px;
+    display: flex;
+    align-items: flex-end;
+  }
+  .hero-img-wrap {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .hero-img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: auto;
+    max-width: none;
+    object-fit: cover;
+    object-position: 50% 16%;
+    opacity: 0.86;
+  }
+  .hero-scrim {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, #0d1117 0%, rgba(13,17,23,0.92) 38%, rgba(13,17,23,0.45) 70%, rgba(13,17,23,0.25) 100%),
+      linear-gradient(0deg, #0d1117 0%, rgba(13,17,23,0.65) 35%, rgba(13,17,23,0) 72%);
+  }
+  .hero-inner {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 64px 18px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .hero-kicker {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--gold);
+  }
+  .hero-title {
+    margin: 0;
+    font-family: 'Hahmlet', serif;
+    font-weight: 600;
+    font-size: clamp(30px, 7.2vw, 52px);
+    line-height: 1.24;
+    letter-spacing: -0.025em;
+    color: #ffffff;
+  }
+  .hero-sub {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.68;
+    color: var(--text-2);
+    max-width: 440px;
+  }
+  .hero-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 6px;
+  }
+  .btn {
+    min-height: 46px;
+    padding: 0 20px;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid var(--line-strong);
+    background: rgba(255,255,255,0.04);
+    color: var(--text);
+    cursor: pointer;
+    transition: background 0.15s, opacity 0.15s;
+  }
+  .btn:active { opacity: 0.75; }
+  .btn-primary {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #111318;
+  }
+  .hero-credit {
+    margin-top: 10px;
+    font-size: 13px;
+    color: var(--text-2);
+  }
+  .hero-credit strong {
+    font-family: 'Hahmlet', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    margin-right: 8px;
+  }
+
+  @media (min-width: 780px) {
+    .hero { min-height: 540px; align-items: center; }
+    .hero-img { right: 0; width: 52%; object-fit: cover; object-position: 48% 16%; opacity: 0.94; }
+    .hero-scrim {
+      background:
+        linear-gradient(90deg, #0d1117 0%, #0d1117 44%, rgba(13,17,23,0.45) 64%, rgba(13,17,23,0.08) 100%),
+        linear-gradient(0deg, #0d1117 0%, rgba(13,17,23,0) 28%);
+    }
+    .hero-inner { padding: 72px 28px; }
+  }
+
+  /* 3-col Pillars (matching p.2) */
+  .pillar-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    border-top: 1px solid var(--line);
+    padding-top: 26px;
+  }
+  @media (min-width: 720px) {
+    .pillar-grid { grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  }
+  .pillar h3 {
+    margin: 6px 0 12px;
+    font-family: 'Hahmlet', serif;
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--text);
+  }
+  .pillar .keyline {
+    font-size: 14px;
+    color: var(--text);
+    margin: 0 0 10px;
+    line-height: 1.65;
+  }
+  .pillar p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+  .callout-bar {
+    margin-top: 28px;
+    background: var(--navy-tint);
+    border: 1px solid rgba(114, 154, 214, 0.22);
+    border-radius: 10px;
+    padding: 18px 20px;
+  }
+  .callout-bar strong {
+    display: block;
+    font-family: 'Hahmlet', serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .callout-bar span {
+    font-size: 13.5px;
+    color: var(--text-2);
+  }
+
+  /* Timeline rows (matching p.3) */
+  .row-list {
+    border-top: 1px solid var(--line);
+  }
+  .row-item {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .row-step {
+    font-family: 'Hahmlet', serif;
+    font-size: 17px;
+    color: var(--gold);
+  }
+  .row-main strong {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 3px;
+  }
+  .row-main span {
+    font-size: 13.5px;
+    color: var(--text-2);
+  }
+  .row-note {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  @media (min-width: 720px) {
+    .row-item {
+      grid-template-columns: 140px 1fr 220px;
+      align-items: center;
+      gap: 20px;
+      padding: 22px 0;
+    }
+    .row-note { text-align: right; }
+  }
+
+  /* Target table (matching p.9) */
+  .target-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .target-name {
+    font-family: 'Hahmlet', serif;
+    font-size: 20px;
+    color: var(--text);
+  }
+  .target-col {
+    font-size: 13.5px;
+    color: var(--text-2);
+    line-height: 1.65;
+  }
+  .target-col .mini-lbl {
+    display: block;
+    font-size: 11px;
+    color: var(--gold);
+    margin-bottom: 2px;
+  }
+  @media (min-width: 720px) {
+    .target-row {
+      grid-template-columns: 170px 1.25fr 1fr;
+      align-items: start;
+      gap: 24px;
+    }
+  }
+
+  /* Duration 2-col (matching p.10) */
+  .dur-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  @media (min-width: 720px) {
+    .dur-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+    }
+    .dur-col:first-child { padding-right: 36px; border-right: 1px solid var(--line); }
+    .dur-col:last-child { padding-left: 36px; }
+  }
+  .dur-col h3 {
+    margin: 6px 0 14px;
+    font-family: 'Hahmlet', serif;
+    font-size: 26px;
+    font-weight: 500;
+  }
+  .dur-step {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 12px;
+    padding: 13px 0;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+  }
+  .dur-step b { color: var(--gold); font-weight: 600; }
+  .dur-step span { color: var(--text-2); }
+
+  /* On-set 4-col (matching p.11) */
+  .onset-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  @media (min-width: 640px) {
+    .onset-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (min-width: 960px) {
+    .onset-grid { grid-template-columns: repeat(4, 1fr); gap: 22px; }
+  }
+  .onset-card {
+    border-top: 1px solid var(--gold);
+    padding-top: 14px;
+  }
+  .onset-card h4 {
+    margin: 4px 0 10px;
+    font-family: 'Hahmlet', serif;
+    font-size: 19px;
+    font-weight: 500;
+  }
+  .onset-card ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13.5px;
+    color: var(--text-2);
+  }
+
+  /* Faculty Filter & Cards */
+  .filter-bar {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    margin-bottom: 22px;
+    scrollbar-width: none;
+    min-width: 0;
+  }
+  .filter-bar::-webkit-scrollbar { display: none; }
+  .chip {
+    min-height: 40px;
+    padding: 0 16px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    color: var(--text-2);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .chip.active {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #111318;
+  }
+
+  /* Director Spotlight */
+  .director-card {
+    display: grid;
+    grid-template-columns: 1fr;
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin-bottom: 24px;
+  }
+  .director-media {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #10151d;
+  }
+  .director-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+  }
+  .director-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, #111720 0%, rgba(17,23,32,0) 45%);
+  }
+  .director-name-overlay {
+    position: absolute;
+    left: 20px;
+    bottom: 16px;
+    z-index: 2;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .director-name-overlay strong {
+    font-family: 'Hahmlet', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #fff;
+  }
+  .director-name-overlay span {
+    font-size: 13px;
+    color: var(--text-2);
+  }
+  .director-body {
+    padding: 22px 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .director-quote {
+    margin: 0;
+    font-family: 'Hahmlet', serif;
+    font-size: 22px;
+    line-height: 1.35;
+    color: var(--text);
+  }
+  .bio-block h4 {
+    margin: 0 0 4px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--gold);
+  }
+  .bio-block p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--text-2);
+    line-height: 1.65;
+  }
+  @media (min-width: 820px) {
+    .director-card {
+      grid-template-columns: 380px 1fr;
+    }
+    .director-media { aspect-ratio: auto; min-height: 460px; }
+    .director-media::after {
+      background:
+        linear-gradient(90deg, rgba(17,23,32,0) 60%, #111720 100%),
+        linear-gradient(0deg, #111720 0%, rgba(17,23,32,0) 35%);
+    }
+    .director-body { padding: 34px 36px; justify-content: center; }
+  }
+
+  /* Faculty Grid */
+  .faculty-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  @media (min-width: 640px) {
+    .faculty-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (min-width: 1000px) {
+    .faculty-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  }
+  .f-card {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    transition: border-color 0.18s, transform 0.12s;
+  }
+  .f-card:active { transform: scale(0.99); }
+  .f-card:hover { border-color: rgba(210, 179, 140, 0.45); }
+  .f-media {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #141a23;
+  }
+  .f-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+  }
+  .f-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, #111720 0%, rgba(17,23,32,0.5) 26%, rgba(17,23,32,0) 58%);
+  }
+  .f-monogram {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: radial-gradient(circle at 50% 35%, #202c3d 0%, #111720 75%);
+    color: var(--gold);
+  }
+  .f-monogram b {
+    font-family: 'Hahmlet', serif;
+    font-size: 46px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: rgba(210, 179, 140, 0.85);
+  }
+  .f-monogram span {
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .f-nameplate {
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 12px;
+    z-index: 2;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .f-nameplate strong {
+    font-family: 'Hahmlet', serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #fff;
+  }
+  .f-nameplate span {
+    font-size: 12.5px;
+    color: var(--text-2);
+    text-align: right;
+  }
+  .f-body {
+    padding: 14px 16px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+  }
+  .f-summary {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-2);
+    line-height: 1.6;
+  }
+  .f-focus {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+    color: var(--text);
+  }
+  .f-focus small {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    margin-bottom: 2px;
+  }
+  .f-more {
+    font-size: 12px;
+    color: var(--gold);
+    font-weight: 600;
+    margin-top: 2px;
+  }
+
+  /* Modal for Full Instructor Career */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    background: rgba(5, 8, 12, 0.8);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display: none;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    width: 100%;
+    max-width: 720px;
+    max-height: 88vh;
+    background: #121821;
+    border: 1px solid var(--line-strong);
+    border-radius: 18px 18px 0 0;
+    overflow-y: auto;
+    padding: 20px 20px calc(28px + env(safe-area-inset-bottom));
+  }
+  @media (min-width: 720px) {
+    .modal-backdrop { align-items: center; padding: 24px; }
+    .modal { border-radius: 16px; max-height: 84vh; padding: 28px; }
+  }
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .modal-close {
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    color: var(--text);
+    font-size: 18px;
+    cursor: pointer;
+  }
+  .modal-photo {
+    width: 100%;
+    max-width: 340px;
+    aspect-ratio: 4 / 5;
+    display: block;
+    object-fit: cover;
+    object-position: center center;
+    border-radius: 12px;
+    margin: 0 auto 18px;
+    border: 1px solid var(--line);
+  }
+  .modal-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  @media (min-width: 600px) {
+    .modal-list { grid-template-columns: 1fr 1fr; }
+  }
+  .modal-box {
+    border-top: 1px solid var(--line);
+    padding-top: 10px;
+  }
+  .modal-box h5 {
+    margin: 0 0 6px;
+    font-size: 12px;
+    color: var(--gold);
+  }
+  .modal-box ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 13px;
+    color: var(--text-2);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  /* Programs & Showcase */
+  .program-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  @media (min-width: 720px) {
+    .program-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  .prog-card {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px;
+  }
+  .prog-card.featured {
+    border-color: rgba(210, 179, 140, 0.5);
+    background: linear-gradient(145deg, #16202e 0%, #111720 100%);
+  }
+  .prog-card h3 {
+    margin: 4px 0 8px;
+    font-family: 'Hahmlet', serif;
+    font-size: 20px;
+    font-weight: 500;
+  }
+  .prog-card p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--text-2);
+  }
+  .showcase {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    padding: 18px;
+  }
+  .showcase img {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+  }
+  @media (min-width: 720px) {
+    .showcase { grid-template-columns: 280px 1fr; align-items: center; gap: 28px; padding: 24px; }
+  }
+
+  /* Practice & Contact */
+  .tool-card {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  .timer-display {
+    font-family: 'Barlow Condensed', monospace;
+    font-size: 56px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--text);
+    text-align: center;
+    margin: 6px 0 14px;
+  }
+  .timer-presets, .timer-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .check-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 48px;
+    padding: 10px 4px;
+    border-bottom: 1px solid var(--line);
+    cursor: pointer;
+    font-size: 14px;
+    color: var(--text-2);
+  }
+  .check-item:last-child { border-bottom: none; }
+  .check-item input {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--gold);
+    flex-shrink: 0;
+  }
+  .check-item.done { color: var(--muted); text-decoration: line-through; }
+
+  textarea.memo-box {
+    width: 100%;
+    min-height: 110px;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid var(--line-strong);
+    background: #0d1117;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.6;
+    resize: vertical;
+  }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-top: 10px;
+  }
+  @media (min-width: 720px) {
+    .contact-grid { grid-template-columns: 1fr 1fr; }
+  }
+  .contact-phone {
+    font-family: 'Barlow Condensed', 'Pretendard', sans-serif;
+    font-size: 36px;
+    font-weight: 500;
+    color: #fff;
+    letter-spacing: 0.02em;
+    display: inline-block;
+    margin-top: 4px;
+  }
+  .contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .footer-note {
+    margin-top: 26px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-row">
+      <div class="brand">
+        <img class="brand-logo" src="bmj_logo.jpg" alt="BMJ 연기학원">
+        <div>
+          <div class="brand-name">비엠제이 연기학원</div>
+          <div class="brand-sub">ARTIST DEVELOPMENT</div>
+        </div>
+      </div>
+      <a class="brand-cta" href="https://docs.google.com/forms/d/1kw2MLHvpDCe3bdus5pZXsLdwJckT1buQyz9udau5GoI/viewform" target="_blank" rel="noopener">상담 · 제휴 문의</a>
+    </div>
+    <nav class="nav-tabs" aria-label="메뉴">
+      <button class="nav-tab active" data-tab="proposal" type="button">제휴 제안</button>
+      <button class="nav-tab" data-tab="faculty" type="button">강사진</button>
+      <button class="nav-tab" data-tab="programs" type="button">수업 · 특강</button>
+      <button class="nav-tab" data-tab="practice" type="button">연습 · 문의</button>
+    </nav>
+  </div>
+</header>
+
+<!-- TAB 1: PROPOSAL OVERVIEW -->
+<main class="tab-panel active" id="tab-proposal">
+  <section class="hero">
+    <div class="hero-img-wrap">
+      <img class="hero-img" src="hero_bmj.jpg" alt="BMJ 연기아카데미 반민정 대표원장">
+      <div class="hero-scrim"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-kicker">소속 아티스트 육성 · 연기교육 제휴 제안서</div>
+      <h1 class="hero-title">연습생의 가능성을,<br>현장에서 통하는<br>실력으로.</h1>
+      <p class="hero-sub">현역 배우와 함께하는 실전 트레이닝.<br>연기·스피치·보컬·움직임부터 오디션·작품별 코칭까지.<br>소속사의 육성 방향에 맞춰 한 사람에게 필요한 훈련을 설계합니다.</p>
+      <div class="hero-foot">
+        <button class="btn btn-primary" type="button" data-go-tab="faculty">강사진 전체 보기</button>
+        <button class="btn" type="button" data-go-tab="practice">제휴 미팅 · 문의</button>
+      </div>
+      <div class="hero-credit"><strong>반민정</strong>배우 · BMJ 연기학원 대표원장</div>
+    </div>
+  </section>
+
+  <div class="container">
+    <section class="section">
+      <div class="sec-head sec-head-split">
+        <div>
+          <div class="sec-label">YOUR ARTIST DEVELOPMENT PARTNER</div>
+          <h2 class="sec-title">소속사의 육성 방향을,<br>아티스트의 실전 역량으로.</h2>
+        </div>
+        <p class="sec-desc">기초 훈련에서 오디션 준비까지, 소속사의 계획과 아티스트의 과제를 하나의 훈련 과정으로 연결합니다.</p>
+      </div>
+
+      <div class="pillar-grid">
+        <div class="pillar">
+          <div class="sec-label">BUILD THE FOUNDATION</div>
+          <h3>기본기는 촘촘하게</h3>
+          <p class="keyline">호흡·발음·듣기와 반응<br>카메라 앞 대사·시선·움직임</p>
+          <p>현역 강사진과 반복해서 실습하며 연습생의 표현 습관을 점검합니다.</p>
+        </div>
+        <div class="pillar">
+          <div class="sec-label">MATCH THE ARTIST</div>
+          <h3>목표는 개별적으로</h3>
+          <p class="keyline">희망 강사 지정 1:1 · 소그룹 1:N<br>수준·이미지·예정 작품별 과제</p>
+          <p>배우·모델·가수의 활동 목표에 맞춰 강사와 훈련의 우선순위를 정합니다.</p>
+        </div>
+        <div class="pillar">
+          <div class="sec-label">MAKE PROGRESS VISIBLE</div>
+          <h3>변화는 보이게</h3>
+          <p class="keyline">초기 진단·장면 영상·개인 과제<br>담당자와 공유하는 핵심 피드백</p>
+          <p>어떤 훈련을 했는지, 무엇이 남았는지 소속사가 준비 상태를 확인합니다.</p>
+        </div>
+      </div>
+
+      <div class="callout-bar">
+        <strong>한예종·중앙대 전공 반민정 원장과 분야별 강사진</strong>
+        <span>대학 강의·심사 경험과 현역의 감각으로, 아티스트의 준비 상태를 세밀하게 짚습니다.</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head sec-head-split">
+        <div>
+          <div class="sec-label">TRAIN / REVIEW / SHARE</div>
+          <h2 class="sec-title">훈련의 변화가,<br>소속사에 보이도록.</h2>
+        </div>
+        <p class="sec-desc">담당자가 아티스트의 준비 상태를 함께 확인할 수 있는 교육을 제안합니다.</p>
+      </div>
+      <div class="row-list">
+        <div class="row-item">
+          <div class="row-step">초기 진단</div>
+          <div class="row-main"><strong>강점과 우선 보완 과제</strong><span>자기소개·기준 장면 촬영과 개인별 진단</span></div>
+          <div class="row-note">무엇부터 연습할지, 출발점을 분명하게.</div>
+        </div>
+        <div class="row-item">
+          <div class="row-step">수업 후 피드백</div>
+          <div class="row-main"><strong>오늘의 훈련과 다음 과제</strong><span>대사·호흡·반응의 핵심 피드백과 개인 연습 과제</span></div>
+          <div class="row-note">수업 밖의 연습도 다음 수업으로 연결되게.</div>
+        </div>
+        <div class="row-item">
+          <div class="row-step">장면 영상 비교</div>
+          <div class="row-main"><strong>처음과 이후의 표현 점검</strong><span>목표 장면 촬영, 초기 영상과 비교한 보완점 정리</span></div>
+          <div class="row-note">준비 상태의 변화를 직접 확인할 수 있게.</div>
+        </div>
+        <div class="row-item">
+          <div class="row-step">다음 훈련 계획</div>
+          <div class="row-main"><strong>활동 일정에 맞춘 후속 준비</strong><span>오디션·광고·작품 일정에 맞는 다음 단계 제안</span></div>
+          <div class="row-note">매니지먼트의 계획과 훈련이 함께 움직이게.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head sec-head-split">
+        <div>
+          <div class="sec-label">ARTIST-SPECIFIC TRAINING</div>
+          <h2 class="sec-title">배우·모델·가수,<br>활동의 목표에 맞춰.</h2>
+        </div>
+        <p class="sec-desc">아티스트의 현재 경험과 예정된 활동을 반영합니다.</p>
+      </div>
+      <div class="row-list">
+        <div class="target-row">
+          <div class="target-name">배우</div>
+          <div class="target-col"><span class="mini-lbl">집중 훈련</span>인물·관계 분석 · 듣기와 반응<br>시선·동선 · 카메라 크기에 맞는 표현</div>
+          <div class="target-col"><span class="mini-lbl">제안 결과물</span>개인 진단과 장면 영상<br>작품별 연습 과제</div>
+        </div>
+        <div class="target-row">
+          <div class="target-name">모델</div>
+          <div class="target-col"><span class="mini-lbl">집중 훈련</span>광고 상황 연기 · 자연스러운 대사<br>표정·시선·리액션 · 제품과의 상호작용</div>
+          <div class="target-col"><span class="mini-lbl">제안 결과물</span>광고 상황 실습 영상<br>카메라 표현 피드백</div>
+        </div>
+        <div class="target-row">
+          <div class="target-name">가수·아이돌</div>
+          <div class="target-col"><span class="mini-lbl">집중 훈련</span>대사와 감정 표현 · 뮤직비디오·숏폼 연기<br>인터뷰 · 자기소개 · 배우 활동 준비</div>
+          <div class="target-col"><span class="mini-lbl">제안 결과물</span>장면 연기 영상<br>말하기·인터뷰 피드백</div>
+        </div>
+        <div class="target-row">
+          <div class="target-name">청소년 연습생</div>
+          <div class="target-col"><span class="mini-lbl">집중 훈련</span>기초 연기·발성 · 자유연기·특기<br>예고·예대 실기 · 자기소개·모의 실기</div>
+          <div class="target-col"><span class="mini-lbl">제안 결과물</span>개별 실기 준비 계획<br>모의 실기 피드백</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head sec-head-split">
+        <div>
+          <div class="sec-label">ONE MONTH / THREE MONTHS</div>
+          <h2 class="sec-title">첫 협력은 4주,<br>육성은 12주까지.</h2>
+        </div>
+        <p class="sec-desc">희망 강사 지정 1:1 / 소그룹 1:N</p>
+      </div>
+      <div class="dur-grid">
+        <div class="dur-col">
+          <div class="sec-label">FOCUSED PREPARATION</div>
+          <h3>1개월 집중</h3>
+          <div class="dur-step"><b>1주</b><span>목표 상담 · 초기 진단 촬영</span></div>
+          <div class="dur-step"><b>2~3주</b><span>개인 보완 과제 · 목표 장면 훈련</span></div>
+          <div class="dur-step"><b>4주</b><span>최종 촬영 · 초기 영상 비교</span></div>
+        </div>
+        <div class="dur-col">
+          <div class="sec-label">CONTINUOUS DEVELOPMENT</div>
+          <h3>3개월 정규</h3>
+          <div class="dur-step"><b>1개월</b><span>호흡·발음·반응·개인 습관 진단</span></div>
+          <div class="dur-step"><b>2개월</b><span>독백·2인 장면 · 카메라 적용</span></div>
+          <div class="dur-step"><b>3개월</b><span>오디션·작품별 훈련 · 최종 리뷰</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head">
+        <div class="sec-label">AUDITION / ON-SET COACHING</div>
+        <h2 class="sec-title">캐스팅 미팅 전부터,<br>촬영 현장까지.</h2>
+      </div>
+      <div class="onset-grid">
+        <div class="onset-card">
+          <div class="sec-label">PREPARE</div>
+          <h4>오디션 준비</h4>
+          <ul>
+            <li>배역·공고에 맞는 대사 선정</li>
+            <li>자기소개·질의응답 점검</li>
+            <li>제출 영상의 시선·프레임 확인</li>
+          </ul>
+        </div>
+        <div class="onset-card">
+          <div class="sec-label">REHEARSE</div>
+          <h4>촬영 전 리허설</h4>
+          <ul>
+            <li>인물·관계·감정 변화 정리</li>
+            <li>대사·동선·장면 연결 점검</li>
+            <li>촬영 당일의 핵심 과제 설정</li>
+          </ul>
+        </div>
+        <div class="onset-card">
+          <div class="sec-label">ON SET</div>
+          <h4>현장 연기 코칭</h4>
+          <ul>
+            <li>대사와 디렉션 적용 점검</li>
+            <li>감정 유지·시선·동선 지원</li>
+            <li>연출·촬영 진행에 맞춘 코칭</li>
+          </ul>
+        </div>
+        <div class="onset-card">
+          <div class="sec-label">REVIEW</div>
+          <h4>촬영 후 피드백</h4>
+          <ul>
+            <li>수행 내용과 보완 과제 정리</li>
+            <li>소속사 담당자와 피드백 공유</li>
+            <li>다음 작품·수업의 훈련에 반영</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head">
+        <div class="sec-label">LET US BUILD THE NEXT SCENE</div>
+        <h2 class="sec-title">소속 아티스트 1명부터,<br>맞춤 운영안을 제안합니다.</h2>
+        <p class="sec-desc">정규 위탁교육 · 단기 워크숍 · 작품별 코칭. 20분의 제휴 미팅에서 목표·대상·일정을 듣고 교육안과 견적을 제안드립니다.</p>
+      </div>
+      <div class="row-list">
+        <div class="row-item">
+          <div class="row-step">목표 확인</div>
+          <div class="row-main"><span>육성 방향과 예정 오디션·작품, 아티스트의 준비 상태를 확인합니다.</span></div>
+          <div class="row-note">STEP 01</div>
+        </div>
+        <div class="row-item">
+          <div class="row-step">강사 매칭</div>
+          <div class="row-main"><span>희망 강사와 필요한 훈련 분야를 바탕으로 개인별 과정을 설계합니다.</span></div>
+          <div class="row-note">STEP 02</div>
+        </div>
+        <div class="row-item">
+          <div class="row-step">4주 시작</div>
+          <div class="row-main"><span>소수 인원으로 시작해 진단 영상과 훈련 결과를 함께 검토합니다.</span></div>
+          <div class="row-note">STEP 03</div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- TAB 2: FACULTY -->
+<main class="tab-panel" id="tab-faculty">
+  <div class="container">
+    <section class="section">
+      <div class="sec-head">
+        <div class="sec-label">THE FACULTY</div>
+        <h2 class="sec-title">현장을 아는 배우와<br>분야별 전담 강사진.</h2>
+        <p class="sec-desc">카드를 누르면 각 선생님의 상세 경력과 주요 작품을 확인할 수 있습니다.</p>
+      </div>
+
+      <!-- Director Spotlight -->
+      <article class="director-card">
+        <div class="director-media">
+          <img src="banminjeong.jpg" alt="반민정 대표원장">
+          <div class="director-name-overlay">
+            <strong>반민정</strong>
+            <span>대표원장 · 배우</span>
+          </div>
+        </div>
+        <div class="director-body">
+          <div class="sec-label">ACTOR &amp; EDUCATOR</div>
+          <h3 class="director-quote">배우에게 필요한 훈련을,<br>현장을 아는 배우가.</h3>
+          <div class="bio-block">
+            <h4>전공과 학위</h4>
+            <p>한국예술종합학교 연극원 연기과 학사<br>중앙대학교 예술대학원 공연영상 전공 석사</p>
+          </div>
+          <div class="bio-block">
+            <h4>대학 강의 · 평가 경험</h4>
+            <p>목원대학교 겸임교수 경력 · 성신여대·국민대·서경대 외래교수 경력<br>서울사이버대학교 연기 강의 · 입시 실기 감독·심사 및 오디션 심사 경험</p>
+          </div>
+          <div class="bio-block">
+            <h4>주요 활동</h4>
+            <p>영화 수취인불명 · 치외법권 · 특별수사본부<br>드라마 각시탈 · 굿닥터 · 금이야 옥이야</p>
+          </div>
+          <div class="bio-block">
+            <h4>교육 관련 수상</h4>
+            <p>2024 한국을 빛낸 인플루언서 어워즈 연기지도자 부문 대상</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Filter -->
+      <div class="filter-bar" role="tablist" aria-label="강사 분야">
+        <button class="chip active" data-filter="all" type="button">전체 (9)</button>
+        <button class="chip" data-filter="acting" type="button">연기</button>
+        <button class="chip" data-filter="speech" type="button">스피치</button>
+        <button class="chip" data-filter="dance" type="button">무용 · 특기</button>
+        <button class="chip" data-filter="vocal" type="button">노래 · 보컬</button>
+      </div>
+
+      <div class="faculty-grid" id="faculty-grid"></div>
+    </section>
+  </div>
+</main>
+
+<!-- TAB 3: PROGRAMS & SHOWCASE -->
+<main class="tab-panel" id="tab-programs">
+  <div class="container">
+    <section class="section">
+      <div class="sec-head">
+        <div class="sec-label">CURRICULUM &amp; SPECIAL</div>
+        <h2 class="sec-title">수업 구성과<br>학생 실습 제작물.</h2>
+        <p class="sec-desc">기초부터 카메라 실전·입시·어린이반까지 목표에 맞춘 소수정예 수업을 운영합니다.</p>
+      </div>
+
+      <div class="program-grid">
+        <article class="prog-card featured">
+          <div class="sec-label">WINTER SPECIAL · 선등록 할인</div>
+          <h3>겨울방학 특별반</h3>
+          <p>기초 발성·장면 연기·카메라 실습을 집중적으로 점검하는 방학 특강. 12월 31일(목)까지 선등록 시 5만 원 할인 혜택을 적용합니다.</p>
+        </article>
+        <article class="prog-card">
+          <div class="sec-label">ENTRANCE &amp; AUDITION</div>
+          <h3>입시 · 오디션 집중반</h3>
+          <p>연극영화과·예술고 진학 및 드라마·영화·광고 오디션 실전 대비. 자유연기·당일대사·특기·카메라 테스트까지 단계별로 준비합니다.</p>
+        </article>
+        <article class="prog-card">
+          <div class="sec-label">ADULT &amp; CAMERA</div>
+          <h3>성인 · 카메라 연기반</h3>
+          <p>대본 분석, 인물 관계, 시선·동선, 카메라 크기에 맞는 호흡과 표현을 실습하고 촬영 영상 피드백으로 보완점을 찾습니다.</p>
+        </article>
+        <article class="prog-card">
+          <div class="sec-label">KIDS &amp; YOUTH</div>
+          <h3>어린이 · 청소년반</h3>
+          <p>표현력과 자신감을 키우는 발성·움직임·장면 실습. 경희대 무용과 안무 선생님 및 보컬·연기 강사진이 함께 협업합니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head">
+        <div class="sec-label">STUDENT PRODUCTION</div>
+        <h2 class="sec-title">직접 찍고 확인하는<br>카메라 연기 실습작.</h2>
+      </div>
+      <div class="showcase">
+        <img src="student_poster.jpg" alt="BMJ연기학원 제작 우리 막내 어쩜 좋아 포스터">
+        <div>
+          <div class="sec-label">BMJ ACTING STUDIO</div>
+          <h3 style="margin:6px 0 10px; font-family:'Hahmlet',serif; font-size:24px; font-weight:500;">&lt;우리 막내 어쩜 좋아&gt;</h3>
+          <p style="margin:0 0 12px; font-size:14px; color:var(--text-2); line-height:1.7;">
+            배운 대사와 감정을 실제 카메라 앞에서 완성해 보는 BMJ연기학원 학생 실습 제작물입니다.<br>
+            출연 신비 · 박소이 · 송주아 · 지도 전세종 부원장 · 제작 BMJ연기학원
+          </p>
+          <p style="margin:0; font-size:13px; color:var(--muted);">초기 진단 영상과 이후 촬영 결과물을 비교하며 변화를 직접 확인합니다.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- TAB 4: PRACTICE & CONTACT -->
+<main class="tab-panel" id="tab-practice">
+  <div class="container">
+    <section class="section">
+      <div class="sec-head">
+        <div class="sec-label">SELF-PRACTICE LAB</div>
+        <h2 class="sec-title">연습 타이머 &amp; 촬영 점검표.</h2>
+        <p class="sec-desc">오디션 독백·장면 촬영 전 바로 체크할 수 있는 연습 도구입니다. 입력 내용은 이 앱에 자동 저장됩니다.</p>
+      </div>
+
+      <div class="tool-card">
+        <div class="sec-label">MONOLOGUE TIMER</div>
+        <div class="timer-display" id="timer-display">01:00</div>
+        <div class="timer-presets">
+          <button class="chip" data-sec="30" type="button">30초</button>
+          <button class="chip active" data-sec="60" type="button">60초</button>
+          <button class="chip" data-sec="90" type="button">90초</button>
+        </div>
+        <div class="timer-actions">
+          <button class="btn btn-primary" id="timer-toggle" type="button">시작</button>
+          <button class="btn" id="timer-reset" type="button">초기화</button>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <div class="sec-label" style="margin-bottom:8px;">CAMERA CHECKLIST</div>
+        <div id="checklist-wrap"></div>
+      </div>
+
+      <div class="tool-card">
+        <div class="sec-label" style="margin-bottom:8px;">PRACTICE MEMO</div>
+        <textarea class="memo-box" id="practice-memo" placeholder="오늘 수업 피드백, 다음 오디션 대사, 보완할 습관을 적어 두세요."></textarea>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head">
+        <div class="sec-label">CONTACT &amp; PARTNERSHIP</div>
+        <h2 class="sec-title">제휴 미팅 · 교육 협력 문의.</h2>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="sec-label">PHONE</div>
+          <a class="contact-phone" href="tel:050219135280">0502-1913-5280</a>
+          <p style="margin:8px 0 0; font-size:14px; color:var(--text-2);">bmjactingacademy@gmail.com</p>
+        </div>
+        <div>
+          <div class="sec-label">LOCATION</div>
+          <p style="margin:6px 0 4px; font-size:15px; color:var(--text);">서울 금천구 벚꽃로 30 · 금천롯데캐슬골드파크 2차 상가동 234호</p>
+          <p style="margin:0; font-size:13.5px; color:var(--muted);">blog.naver.com/bmjacting</p>
+        </div>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="https://docs.google.com/forms/d/1kw2MLHvpDCe3bdus5pZXsLdwJckT1buQyz9udau5GoI/viewform" target="_blank" rel="noopener">무료 상담 · 테스트 신청</a>
+        <a class="btn" href="https://pf.kakao.com/_Msxchn" target="_blank" rel="noopener">카카오톡 채널</a>
+        <a class="btn" href="https://naver.me/Fmf9NtMH" target="_blank" rel="noopener">네이버 지도</a>
+      </div>
+      <div class="footer-note">
+        <span>비엠제이 연기학원 · AGENCY PARTNERSHIP</span>
+        <span>2026</span>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- Instructor Detail Modal -->
+<div class="modal-backdrop" id="faculty-modal" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <div class="sec-label" id="modal-role"></div>
+        <h3 id="modal-name" style="margin:2px 0 0; font-family:'Hahmlet',serif; font-size:26px; font-weight:500;"></h3>
+      </div>
+      <button class="modal-close" id="modal-close" type="button" aria-label="닫기">×</button>
+    </div>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var FACULTY = [
+    {
+      id: 'jeonsejong',
+      name: '전세종',
+      role: '부원장 · 배우',
+      cat: ['acting'],
+      photo: 'jeonsejong.jpg',
+      summary: '제8회 서울웹페스트 남우조연상 · 정년이 · 감사합니다 · 비상선언',
+      focus: '장면 분석 · 상대 반응 · 카메라 연기',
+      sections: [
+        { title: '수상', items: ['제8회 서울웹페스트 남우조연상'] },
+        { title: '드라마 · 영화', items: ['정년이 · 감사합니다 · 고스트 닥터', '비상선언 · 앵커 · 순례네 국밥'] },
+        { title: '연습생에게 더하는 훈련', items: ['장면 분석 · 상대 반응 · 카메라 연기'] }
+      ]
+    },
+    {
+      id: 'jeongsiha',
+      name: '정시하',
+      role: '아나운서 · 배우',
+      cat: ['speech', 'acting'],
+      photo: 'jeongsiha.jpg',
+      summary: '청주 KBS 아나운서 · 태종 이방원 · 굿파트너 · 강매강',
+      focus: '발성·발음 · 대사 전달 · 인터뷰',
+      sections: [
+        { title: '방송 경력', items: ['청주 KBS 아나운서', 'KBS2 생생정보통 리포터 경력'] },
+        { title: '작품 · 광고', items: ['태종 이방원 · 굿파트너 · 강매강', '삼성전자 · SKT 등 광고 출연'] },
+        { title: '연습생에게 더하는 훈련', items: ['발성·발음 · 대사 전달 · 인터뷰'] }
+      ]
+    },
+    {
+      id: 'shindonggeun',
+      name: '신동근',
+      role: '연기 강사 · 배우',
+      cat: ['acting'],
+      photo: 'shindonggeun.jpg',
+      summary: '한국예술종합학교 연기전공 MFA · tvN 오싹한 연애 · 티빙 LTNS · 폭군',
+      focus: '기초 연기 · 인물 분석 · 장면 실습 · 외국어 대사',
+      sections: [
+        { title: '전공 · 수상', items: ['한국예술종합학교 연기전공 MFA', '2025 한국방송연기자협회 배우 콘테스트 입선'] },
+        { title: '언어 · 특기', items: ['북한말 · 일어(JLPT N1) · 영어', '아이스댄싱 · 수영 · 요가 · 필라테스'] },
+        { title: '방송', items: ['2026 tvN <오싹한 연애>, 용인FC <거기는 미르>, <정情시장>', '2024 티빙 <LTNS>, 신협 <든든한 등>', '2023 넷플릭스 <ドラマな恋がしたい>'] },
+        { title: '영화', items: ['2026 <캡슐> · 2025 <Moon by Will>', '2024 <폭군>, <우산>, <Drug>', '2019 <봉오동전투> 외 다수'] },
+        { title: '공연', items: ['2025 <우리 읍내>, <벨기에 물고기>', '2024 <Today>, <투란도트>', '2022 <한 여름 밤의 꿈>, <갈매기> 외 다수'] },
+        { title: '연습생에게 더하는 훈련', items: ['기초 연기 · 인물 분석 · 장면 실습 · 외국어 대사'] }
+      ]
+    },
+    {
+      id: 'kimbosun',
+      name: '김보선',
+      role: '연기 · 뮤지컬 강사',
+      cat: ['acting', 'vocal'],
+      photo: 'kimbosun.jpg',
+      summary: '한국예술종합학교 연극원 연기과 · 공연 7편 · 영화·영상 다수',
+      focus: '장면 연기 · 뮤지컬 표현 · 카메라 실습',
+      sections: [
+        { title: '학력 · 특기', items: ['한국예술종합학교 연극원 연기과', '특기: 태권도 · 수영 · 장구 · 운전'] },
+        { title: '공연', items: [
+          '2021 Almost Maine - 마블린役',
+          '2022 풍-덩 프로젝트 - 량役',
+          '2023 넥타르 - 여자役',
+          '2024 스페인 연극 - 누리아役',
+          '2024 우리는 손가락을 걸어 맹세 - 티라노役',
+          '2025 망명정부주식회사 - 여2役',
+          '2025 부패한 젤리 한 스푼 - 무당役'
+        ]},
+        { title: '영상', items: [
+          '2018-2020 공모전 영상 다수',
+          '2022-2024 한예종 영화과 작업 다수',
+          '2025 서울프라이드영화제 EINI',
+          '2025 하얀길',
+          '2026 sliding life'
+        ]}
+      ]
+    },
+    {
+      id: 'parkyeongjin',
+      name: '박영진',
+      role: '연기 강사 · 배우',
+      cat: ['acting'],
+      photo: 'parkyeongjin.jpg',
+      summary: '국민대 미디어연기예술학부 · 영화 더 킹 · 연극 올모스트 메인',
+      focus: '기초 연기 · 인물 분석 · 카메라 장면',
+      sections: [
+        { title: '학력', items: ['국민대 미디어연기예술학부 2017년 입학'] },
+        { title: '주요 활동', items: ['영화 더 킹 · 연극 올모스트 메인', '숏폼 그해 우리는 · 피스 메이커'] },
+        { title: '연습생에게 더하는 훈련', items: ['대본을 읽고 장면 안에서 행동하도록', '기초 연기 · 인물 분석 · 카메라 장면'] }
+      ]
+    },
+    {
+      id: 'seobyeori',
+      name: '서별이',
+      role: '무용 · 연기 강사',
+      cat: ['dance', 'acting'],
+      photo: 'seobyeori.jpg',
+      summary: '한양대 무용학과 · 예원예술대 영화영상학과 석사 · 치얼업',
+      focus: '한국무용 · 움직임 · 입시 무용 특기 · 장면 연기',
+      sections: [
+        { title: '학력', items: ['한양대학교 무용학과 졸업', '예원예술대 문화예술대학원 영화영상학과 석사'] },
+        { title: '주요 공연 · 드라마', items: ['공연 에밀레 · 바실라 · 춘향전', '드라마 치얼업 · 푸른 바다의 전설'] },
+        { title: '주요 수상', items: ['2025 한복모델선발대회 인 코리아 대상 (문화체육관광부 장관상)', '2021 소서노 여대왕 선발대회 ‘미’'] },
+        { title: '연습생에게 더하는 훈련', items: ['무용 / 한국무용 · 움직임 · 입시 무용 특기', '연기 / 장면 연기 · 카메라 표현'] }
+      ]
+    },
+    {
+      id: 'parkseonyeong',
+      name: '박선영',
+      role: '노래 · 보컬 강사',
+      cat: ['vocal'],
+      photo: 'parkseonyeong.jpg',
+      summary: 'BMJ 노래·보컬 수업 담당 · 노래와 연기의 호흡 연결',
+      focus: '노래 발성 · 호흡 · 가사 전달 · 곡 해석',
+      sections: [
+        { title: '담당', items: ['BMJ 노래·보컬 수업 담당', '노래와 연기의 호흡을 연결하는 과정'] },
+        { title: '연습생에게 더하는 훈련', items: ['노래 발성 · 호흡 · 가사 전달 · 곡 해석'] }
+      ]
+    },
+    {
+      id: 'kimdongyeong',
+      name: '김동영',
+      role: '노래 · 보컬 강사',
+      cat: ['vocal'],
+      photo: 'kimdongyeong.jpg',
+      summary: '정화예술대학교 실용음악과 졸업 · 개인 보컬 트레이닝',
+      focus: '호흡·발성 · 음정·리듬 · 개인곡 훈련',
+      sections: [
+        { title: '학력 · 경력', items: ['정화예술대학교 실용음악과 졸업', '버스킹·공연 활동 경험', '개인 보컬 트레이닝 지도 경험'] },
+        { title: '연습생에게 더하는 훈련', items: ['호흡·발성 · 음정·리듬 · 개인곡 훈련'] }
+      ]
+    },
+    {
+      id: 'kimseongil',
+      name: '김성일',
+      role: '무용 · 특기 강사',
+      cat: ['dance'],
+      photo: 'kimseongil.jpg',
+      summary: '경희대학교 무용학부 한국무용 전공 · 무용·뮤지컬·연극·영상',
+      focus: '한국무용 · 신체 표현 · 무용 특기',
+      sections: [
+        { title: '전공 · 학력', items: ['경희대학교 무용학부 한국무용 전공'] },
+        { title: '무용 · 주요 무대', items: [
+          '2026 발레 <돈키호테>',
+          '2018-19 무용극 <에밀레> · 2017 <바실라>',
+          '2024 평창유스올림픽 개막식',
+          '2022 신라문화제 <화백제전>',
+          '2024 마당극 <땅의소리 하늘의소리 물의소리>',
+          '2025 창작무악극 <사명당 아리랑-한비(汗碑)>',
+          '2024 전시 <이토준지 호러하우스>'
+        ]},
+        { title: '뮤지컬', items: [
+          '2026 수원판타지 <야조>',
+          '2026 DIMF 특별공연 <독립군 아리랑>',
+          '2022 <태양의 꽃> · 2021 <용화향도> · 2020 <월명>'
+        ]},
+        { title: '연극', items: [
+          '2026 <저승난장> · <핏빛, 그 찰나의 순간>',
+          '2025 <하우하우> · 2024 <그류? 그류!> · <극한가족>',
+          '2023-24 <풍월주 50찬>'
+        ]},
+        { title: '영화 · 드라마', items: [
+          '2025 상업영화 <여전히 찬란하게>',
+          '2025 단편뮤지컬영화 <출가해도 될까요?>',
+          '2024 단편뮤지컬영화 <섹시파리> · 단편영화 <카페디엠>',
+          '2023 TVING 드라마 <마이샵>'
+        ]}
+      ]
+    }
+  ];
+
+  // Tabs
+  var tabs = document.querySelectorAll('.nav-tab');
+  var panels = document.querySelectorAll('.tab-panel');
+  function switchTab(id) {
+    tabs.forEach(function (t) { t.classList.toggle('active', t.dataset.tab === id); });
+    panels.forEach(function (p) { p.classList.toggle('active', p.id === 'tab-' + id); });
+    try { sessionStorage.setItem('bmj_active_tab', id); } catch (e) {}
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () { switchTab(t.dataset.tab); });
+  });
+  document.querySelectorAll('[data-go-tab]').forEach(function (b) {
+    b.addEventListener('click', function () { switchTab(b.dataset.goTab); });
+  });
+  try {
+    var savedTab = sessionStorage.getItem('bmj_active_tab');
+    if (savedTab && document.getElementById('tab-' + savedTab)) switchTab(savedTab);
+  } catch (e) {}
+
+  // Render Faculty
+  var grid = document.getElementById('faculty-grid');
+  function renderFaculty(filter) {
+    grid.innerHTML = '';
+    FACULTY.filter(function (f) {
+      return filter === 'all' || f.cat.indexOf(filter) !== -1;
+    }).forEach(function (f) {
+      var card = document.createElement('article');
+      card.className = 'f-card';
+      var mediaHtml = f.photo
+        ? '<img src="' + f.photo + '" alt="' + f.name + ' ' + f.role + '">'
+        : '<div class="f-monogram"><b>' + (f.monogram || f.name.charAt(0)) + '</b><span>프로필 사진 준비 중</span></div>';
+      card.innerHTML =
+        '<div class="f-media">' + mediaHtml +
+        '<div class="f-nameplate"><strong>' + f.name + '</strong><span>' + f.role + '</span></div></div>' +
+        '<div class="f-body">' +
+        '<p class="f-summary">' + f.summary + '</p>' +
+        '<div class="f-focus"><small>연습생에게 더하는 훈련</small>' + f.focus + '</div>' +
+        '<div class="f-more">상세 경력 보기 →</div>' +
+        '</div>';
+      card.addEventListener('click', function () { openModal(f); });
+      grid.appendChild(card);
+    });
+  }
+  renderFaculty('all');
+
+  document.querySelectorAll('.filter-bar .chip').forEach(function (c) {
+    c.addEventListener('click', function () {
+      document.querySelectorAll('.filter-bar .chip').forEach(function (x) { x.classList.remove('active'); });
+      c.classList.add('active');
+      renderFaculty(c.dataset.filter);
+    });
+  });
+
+  // Modal
+  var modalBg = document.getElementById('faculty-modal');
+  var modalRole = document.getElementById('modal-role');
+  var modalName = document.getElementById('modal-name');
+  var modalContent = document.getElementById('modal-content');
+  function openModal(f) {
+    modalRole.textContent = f.role;
+    modalName.textContent = f.name;
+    var html = f.photo ? '<img class="modal-photo" src="' + f.photo + '" alt="' + f.name + '">' : '';
+    html += '<div class="modal-list">';
+    f.sections.forEach(function (s) {
+      html += '<div class="modal-box"><h5>' + s.title + '</h5><ul>';
+      s.items.forEach(function (it) {
+        html += '<li>' + it.replace(/</g, '&lt;').replace(/>/g, '&gt;') + '</li>';
+      });
+      html += '</ul></div>';
+    });
+    html += '</div>';
+    modalContent.innerHTML = html;
+    modalBg.classList.add('open');
+  }
+  document.getElementById('modal-close').addEventListener('click', function () {
+    modalBg.classList.remove('open');
+  });
+  modalBg.addEventListener('click', function (e) {
+    if (e.target === modalBg) modalBg.classList.remove('open');
+  });
+
+  // Timer
+  var baseSec = 60, remainSec = 60, tick = null;
+  var display = document.getElementById('timer-display');
+  var toggleBtn = document.getElementById('timer-toggle');
+  function fmt(s) {
+    var m = Math.floor(s / 60), r = s % 60;
+    return (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r;
+  }
+  function stopTimer() {
+    if (tick) { clearInterval(tick); tick = null; }
+    toggleBtn.textContent = '시작';
+  }
+  document.querySelectorAll('.timer-presets .chip').forEach(function (c) {
+    c.addEventListener('click', function () {
+      document.querySelectorAll('.timer-presets .chip').forEach(function (x) { x.classList.remove('active'); });
+      c.classList.add('active');
+      stopTimer();
+      baseSec = Number(c.dataset.sec);
+      remainSec = baseSec;
+      display.textContent = fmt(remainSec);
+    });
+  });
+  toggleBtn.addEventListener('click', function () {
+    if (tick) { stopTimer(); return; }
+    if (remainSec <= 0) remainSec = baseSec;
+    toggleBtn.textContent = '일시정지';
+    tick = setInterval(function () {
+      remainSec -= 1;
+      display.textContent = fmt(Math.max(0, remainSec));
+      if (remainSec <= 0) {
+        stopTimer();
+        try {
+          var Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) {
+            var ac = new Ctx(), o = ac.createOscillator(), g = ac.createGain();
+            o.connect(g); g.connect(ac.destination);
+            o.frequency.value = 660; g.gain.value = 0.08;
+            o.start(); o.stop(ac.currentTime + 0.25);
+          }
+        } catch (e) {}
+      }
+    }, 1000);
+  });
+  document.getElementById('timer-reset').addEventListener('click', function () {
+    stopTimer();
+    remainSec = baseSec;
+    display.textContent = fmt(remainSec);
+  });
+
+  // Checklist (per-key localStorage)
+  var checks = [
+    { key: 'chk_camera_frame', label: '렌즈 높이(눈높이)와 바스트샷 프레임 확인' },
+    { key: 'chk_breathing', label: '대사 시작 전 호흡 1회 정리 · 시선 고정' },
+    { key: 'chk_diction', label: '발음·끝음 처리와 상대 반응 타이밍 체크' },
+    { key: 'chk_review', label: '촬영본 다시 보며 보완점 1가지 메모하기' }
+  ];
+  var cwrap = document.getElementById('checklist-wrap');
+  checks.forEach(function (item) {
+    var val = false;
+    try { val = localStorage.getItem(item.key) === '1'; } catch (e) {}
+    var row = document.createElement('label');
+    row.className = 'check-item' + (val ? ' done' : '');
+    var inp = document.createElement('input');
+    inp.type = 'checkbox';
+    inp.checked = val;
+    inp.addEventListener('change', function () {
+      row.classList.toggle('done', inp.checked);
+      try { localStorage.setItem(item.key, inp.checked ? '1' : '0'); } catch (e) {}
+    });
+    var span = document.createElement('span');
+    span.textContent = item.label;
+    row.appendChild(inp);
+    row.appendChild(span);
+    cwrap.appendChild(row);
+  });
+
+  // Memo
+  var memo = document.getElementById('practice-memo');
+  try {
+    var m = localStorage.getItem('bmj_practice_memo');
+    if (m) memo.value = m;
+  } catch (e) {}
+  memo.addEventListener('input', function () {
+    try { localStorage.setItem('bmj_practice_memo', memo.value); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
